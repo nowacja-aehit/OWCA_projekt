@@ -1,0 +1,16 @@
+# Dane: klatki z odcinków i indeks embeddingów (duże, materiał chroniony prawem autorskim)
+data/
+*.mkv
+*.jpg
+*.png
+*.npz
+
+# Środowisko i cache
+.venv/
+.cache/
+__pycache__/
+*.pyc
+
+# Ustawienia lokalne IDE / narzędzi
+.idea/
+.claude/

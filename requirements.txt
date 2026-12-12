@@ -1,0 +1,8 @@
+# torch z CUDA: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch
+torchvision
+av
+gradio
+transformers
+numpy
+pillow
