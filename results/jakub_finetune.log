@@ -1,0 +1,54 @@
+Podział: {'train': 129829, 'val': 14881, 'test': 29502, 'drop': 10874}
+
+
+
+== Wyszukiwanie najbliższego sąsiada (DINOv2) ==
+
+
+
+  czysty: top-1 35.1%
+
+  rozmycie: top-1 29.9%
+
+  jpeg q=15: top-1 32.7%
+
+  kadr 60%: top-1 28.0%
+
+  ciemniej: top-1 34.8%
+
+  mały 160px: top-1 34.2%
+
+
+
+== ResNet-18 douczany w całości ==
+
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to .cache\torch\hub\checkpoints\resnet18-f37072fd.pth
+
+
+
+    epoka 1/5: loss 3.9368, val acc 26.9% (457 s)
+
+    epoka 2/5: loss 2.3862, val acc 33.7% (891 s)
+
+    epoka 3/5: loss 1.6855, val acc 40.1% (1340 s)
+
+    epoka 4/5: loss 1.3063, val acc 42.8% (1800 s)
+
+    epoka 5/5: loss 1.1402, val acc 43.9% (2262 s)
+
+  czysty: top-1 39.4%
+
+  rozmycie: top-1 34.4%
+
+  jpeg q=15: top-1 23.5%
+
+  kadr 60%: top-1 33.3%
+
+  ciemniej: top-1 38.3%
+
+  mały 160px: top-1 38.1%
+
+
+
+Raport: results\results.md
+
